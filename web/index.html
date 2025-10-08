@@ -1,13 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Real-Time Edge Viewer</title>
+<meta charset="UTF-8">
+<title>Real-Time Edge Detection Viewer</title>
+<style>
+body { font-family: sans-serif; text-align: center; margin: 20px; }
+#frame-container { position: relative; display: inline-block; }
+#stats { position: absolute; top: 10px; left: 10px; color: white; background: rgba(0,0,0,0.5); padding: 5px; }
+img { max-width: 100%; height: auto; }
+</style>
 </head>
 <body>
-  <div id="root"></div>
-  <script type="module" src="/src/main.tsx"></script>
+<h1>Real-Time Edge Detection Viewer</h1>
+<div id="frame-container">
+<img id="frame" src="./assets/sample-frame.png" alt="Processed Frame">
+<div id="stats">Resolution: 1280x720 | FPS: 15</div>
+</div>
+<script type="module" src="./main.ts"></script>
 </body>
 </html>
-
