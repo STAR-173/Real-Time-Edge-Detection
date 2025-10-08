@@ -28,11 +28,6 @@ README.md
 
 ---
 
-## Screenshots / GIFs
-*(Add screenshots or GIFs of Android app and web viewer here)*
-
----
-
 ## Setup Instructions
 
 ### **Android App**
