@@ -1,0 +1,2 @@
+rootProject.name = "RealTimeEdgeViewer"
+include(":app")
